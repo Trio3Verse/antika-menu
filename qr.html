@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QR المنيو</title>
+<style>body{font-family:system-ui,Tahoma,sans-serif;text-align:center;padding:24px;background:#fff;color:#045a66}
+input{width:min(100%,420px);padding:10px;direction:ltr}button{padding:10px 24px;margin:12px}canvas{width:min(100%,320px);display:block;margin:auto}
+@media print{input,button,.no p{display:none}}</style></head>
+<body>
+<div class="no"><img src="logo.png" alt="أنتيكا" style="width:160px"></div>
+<div class="no"><p>رابط المنيو:</p><input id="url"><br><button id="dl">تنزيل صورة</button><button onclick="print()">طباعة</button></div>
+<h2>امسح الكود لتشوف المنيو</h2><canvas id="c"></canvas>
+<script src="qrcode.js"></script>
+<script>
+const i = document.getElementById("url"), c = document.getElementById("c");
+i.value = new URL("./", location.href).href;
+function draw(){
+  const q = qrcode(0,"M"); q.addData(i.value.trim()); q.make();
+  const n = q.getModuleCount(), s = 20, m = 4;
+  c.width = c.height = (n + 2*m)*s;
+  const x = c.getContext("2d");
+  x.fillStyle = "#fff"; x.fillRect(0,0,c.width,c.height); x.fillStyle = "#033c44";
+  for(let r=0;r<n;r++) for(let k=0;k<n;k++) if(q.isDark(r,k)) x.fillRect((k+m)*s,(r+m)*s,s,s);
+}
+i.oninput = draw; draw();
+document.getElementById("dl").onclick = () => { const a = document.createElement("a"); a.href = c.toDataURL(); a.download = "menu-qr.png"; a.click(); };
+</script>
+</body></html>
