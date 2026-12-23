@@ -1,1 +1,1 @@
-حط صور المشاريب هون (1.jpg ... 32.jpg) وغيّر حقل image بملف drinks.json إلى images/1.jpg وهكذا
+صور المشاريب: حط الصورة هون واكتب مسارها بحقل image بملف drinks.json، مثلاً images/1.jpg
