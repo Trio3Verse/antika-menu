@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f6f0e4">
 <title>أنتيكا | المنيو</title>
-<link rel="preconnect" href="https://images.unsplash.com">
 <style>
 @font-face{font-family:Taj;font-display:swap;src:url(fonts/tajawal-arabic-400.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FEFF}
 @font-face{font-family:Taj;font-display:swap;src:url(fonts/tajawal-latin-400.woff2);unicode-range:U+0000-00FF}
@@ -32,24 +31,28 @@ input{display:block;width:100%;padding:11px 20px;border-radius:99px;border:1px s
 #tabs{display:flex;gap:8px;overflow-x:auto;padding-top:10px;scrollbar-width:none}
 #tabs button{flex:none;padding:7px 18px;border-radius:99px;border:1px solid #045a6655;background:var(--paper);transition:.25s}
 #tabs button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:var(--paper);font-weight:700}
-#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:26px 14px;max-width:960px;margin:24px auto;padding:0 16px}
-.card{display:flex;flex-direction:column;border:0;background:none;text-align:center;opacity:0;translate:0 24px;transition:opacity .6s,translate .6s,transform .25s}
+#grid{max-width:620px;margin:18px auto;padding:0 14px}
+#grid h2{width:fit-content;margin:28px auto 10px;padding:6px 30px;text-align:center;font-size:1.25rem;color:var(--paper);background:var(--teal);border:1px solid var(--gold);outline:3px solid var(--teal);border-radius:99px}
+#grid h2 small{display:block;font-size:.8rem;font-weight:400}
+.card{display:flex;align-items:center;gap:10px;width:100%;min-height:56px;margin-bottom:8px;padding:8px 14px;border:1px solid #c6963655;border-radius:14px;background:#fffaf0d9;text-align:start;opacity:0;translate:0 20px;transition:opacity .5s,translate .5s,transform .2s}
 .card.in{opacity:1;translate:0 0}
-.card:active{transform:scale(.96)}
-.arch{display:block;width:100%;aspect-ratio:3/4;border-radius:50% 50% 10px 10px/37.5% 37.5% 10px 10px;border:1px solid var(--gold);background:var(--paper);padding:5px}
-.pic{position:relative;width:100%;height:100%;border-radius:inherit;overflow:hidden;background:var(--teal) var(--win) center/38% no-repeat}
-.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
-.card:hover img{transform:scale(1.08)}
-.card b{display:block;font:700 1.1rem Taj,sans-serif;color:var(--teal);margin-top:10px}
-.price{display:block;color:#805c10;font-weight:700}
+.card:active{transform:scale(.97)}
+.card b{font-size:1.08rem;color:var(--teal)}
+.card i{flex:1;min-width:12px;border-bottom:2px dotted #c69636aa}
+.price{white-space:nowrap;color:#805c10;font-weight:700}
+.thumb{flex:none;width:48px;height:60px;border-radius:24px 24px 6px 6px;border:1px solid var(--gold)}
+.pic{position:relative;overflow:hidden;background:var(--teal) var(--win) center/38% no-repeat}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #msg{text-align:center;padding:24px}
 #surprise{position:fixed;z-index:4;bottom:calc(18px + env(safe-area-inset-bottom));left:50%;translate:-50% 0;white-space:nowrap;padding:13px 26px;border-radius:99px;border:1px solid var(--gold);background:var(--deep);color:var(--paper);font-weight:700;box-shadow:0 8px 24px #033c4455}
 dialog{margin:auto;width:min(94vw,420px);max-height:92dvh;border:1px solid var(--gold);border-radius:210px 210px 22px 22px;background:var(--deep);color:var(--paper);padding:10px;text-align:center;overflow:auto}
 dialog[open]{animation:rise .45s ease}
 dialog::backdrop{background:#02262bd0;backdrop-filter:blur(4px)}
-dialog .pic{height:min(46dvh,400px);border-radius:200px 200px 14px 14px}
+dialog .pic{height:min(40dvh,340px);border-radius:200px 200px 14px 14px}
+dialog .pic.none{height:130px;background-size:auto 80%}
 dialog h2{font:700 1.7rem Taj,sans-serif;color:#e4bb66;margin:16px 0 8px}
 dialog p{line-height:1.9;padding:0 16px}
+#ding{font-size:.92rem;color:#c9dcda;margin-top:8px}
 dialog .price{color:#e4bb66;margin-top:8px}
 .nav{display:flex;justify-content:space-between;gap:8px;padding:16px 6px 6px}
 .nav button{padding:9px 18px;border-radius:99px;border:1px solid #c6963699;background:none}
@@ -79,7 +82,7 @@ dialog .price{color:#e4bb66;margin-top:8px}
 <button id="surprise" hidden>محتار؟ خلّي أنتيكا تختارلك</button>
 <dialog id="box" aria-labelledby="dname">
   <div class="pic" id="dpic"></div>
-  <h2 id="dname"></h2><p id="ddesc"></p><p class="price" id="dprice"></p>
+  <h2 id="dname"></h2><p id="ddesc"></p><p id="ding"></p><p class="price" id="dprice"></p>
   <div class="nav"><button id="prev">السابق</button><button id="close">إغلاق</button><button id="next">التالي</button></div>
 </dialog>
 <script>
@@ -103,8 +106,10 @@ function show(i){
   current = (i + list.length) % list.length;
   const d = list[current];
   picture($("dpic"), d, 700, true);
+  $("dpic").classList.toggle("none", !d.image);
   $("dname").textContent = d.name;
   $("ddesc").textContent = d.description || "اسأل الكرسون عن حكاية هالصنف.";
+  $("ding").textContent = d.ingredients ? "المكونات: " + d.ingredients : "";
   $("dprice").textContent = d.price || "";
   if(!$("box").open) $("box").showModal();
 }
@@ -112,16 +117,24 @@ const seen = new IntersectionObserver(es => es.forEach(e => {
   if(e.isIntersecting){ e.target.classList.add("in"); seen.unobserve(e.target); }
 }));
 function render(){
-  const q = $("search").value.trim();
-  list = drinks.filter(d => (cat === "الكل" || d.category === cat) && d.name.includes(q));
+  const q = $("search").value.trim().toLowerCase();
+  list = drinks.filter(d => (cat === "الكل" || d.category === cat) && d.name.toLowerCase().includes(q));
   seen.disconnect();
-  $("grid").replaceChildren(...list.map((d,i) => {
-    const b = el("button","card"), arch = el("span","arch"), p = el("div","pic");
-    picture(p, d, 360, i < 4); arch.append(p);
-    b.append(arch, el("b","",d.name), el("span","price",d.price));
+  let last = "";
+  $("grid").replaceChildren(...list.flatMap((d,i) => {
+    const b = el("button","card"), out = [];
+    if(d.category !== last){
+      last = d.category;
+      const h = el("h2","",d.category);
+      if(d.note) h.append(el("small","",d.note));
+      out.push(h);
+    }
+    if(d.image){ const t = el("span","pic thumb"); picture(t, d, 120); b.append(t); }
+    b.append(el("b","",d.name));
+    if(d.price) b.append(el("i"), el("span","price",d.price));
     b.onclick = () => show(i);
     seen.observe(b);
-    return b;
+    return [...out, b];
   }));
   $("surprise").hidden = !list.length;
   $("msg").textContent = list.length ? "" : "ما في صنف بهالاسم";
@@ -135,7 +148,7 @@ function tabs(){
   }));
 }
 $("search").oninput = render;
-$("surprise").onclick = () => { const pool = list.map((d,i) => i).filter(i => !["النرجيلة","الموالح"].includes(list[i].category)); show(pool.length ? pool[Math.floor(Math.random() * pool.length)] : 0); };
+$("surprise").onclick = () => { const pool = list.map((d,i) => i).filter(i => !["النرجيلة","الموالح"].includes(list[i].category) && (cat !== "الكل" || !list[i].alcohol)); show(pool.length ? pool[Math.floor(Math.random() * pool.length)] : 0); };
 $("next").onclick = () => show(current + 1);
 $("prev").onclick = () => show(current - 1);
 $("close").onclick = () => $("box").close();
@@ -150,7 +163,7 @@ $("box").addEventListener("touchend", e => {
 fetch("drinks.json", {cache:"no-cache"})
   .then(r => { if(!r.ok) throw 0; return r.json(); })
   .then(data => {
-    drinks = data.sections.flatMap(s => s.items.map(d => ({...d, category: short(s.title)})));
+    drinks = data.sections.flatMap(s => s.items.map(d => ({...d, category: short(s.title), alcohol: s.alcohol, note: s.note})));
     tabs(); render();
   })
   .catch(() => $("msg").textContent = "ما انقرا ملف drinks.json. تأكد إنو مكتوب صح، وإنك فاتح الصفحة من رابط.");

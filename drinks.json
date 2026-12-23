@@ -1,195 +1,223 @@
 {
   "sections": [
     {
-      "title": "المشروبات الباردة",
-      "note": "فيرجن بدون كحول",
+      "title": "المشروبات الساخنة",
+      "note": "",
+      "alcohol": false,
       "items": [
         {
           "id": 1,
-          "name": "أنتيكا أكسبرس",
-          "price": "35 ألف",
-          "description": "",
-          "image": "https://images.unsplash.com/photo-1761361371739-546f12a9cee4?auto=format&fit=crop&w=360&q=55"
-        },
-        {
-          "id": 2,
-          "name": "أنتيكا وينتر غوست",
-          "price": "40 ألف",
-          "description": "",
-          "image": "https://images.unsplash.com/photo-1782849206170-dba15f39acb7?auto=format&fit=crop&w=360&q=55"
-        },
-        {
-          "id": 3,
-          "name": "ليمون منت آيس تي",
-          "price": "35 ألف",
-          "description": "شاي مثلج منعش بالليمون والنعنع.",
-          "image": "https://images.unsplash.com/photo-1782849205997-335c93fdc6c8?auto=format&fit=crop&w=360&q=55"
-        },
-        {
-          "id": 4,
-          "name": "بيتش آيس تي",
-          "price": "35 ألف",
-          "description": "شاي مثلج بنكهة الدراق.",
-          "image": "https://images.unsplash.com/photo-1661942477265-c6e3fbebb714?auto=format&fit=crop&w=360&q=55"
-        },
-        {
-          "id": 5,
-          "name": "غرين فورست",
-          "price": "40 ألف",
-          "description": "",
-          "image": "https://images.unsplash.com/photo-1634496064950-02f043806b09?auto=format&fit=crop&w=360&q=55"
-        },
-        {
-          "id": 6,
-          "name": "بلو أوشن",
-          "price": "40 ألف",
-          "description": "",
-          "image": "https://images.unsplash.com/photo-1654074518423-750767f571a9?auto=format&fit=crop&w=360&q=55"
-        },
-        {
-          "id": 7,
-          "name": "ليتشي كلاود",
-          "price": "40 ألف",
-          "description": "",
-          "image": "https://images.unsplash.com/photo-1760754726576-cd27f9857eaf?auto=format&fit=crop&w=360&q=55"
-        },
-        {
-          "id": 8,
-          "name": "مانغو باشن فروت كولر",
-          "price": "40 ألف",
-          "description": "مشروب بارد بنكهة المانغا والباشن فروت.",
-          "image": "https://images.unsplash.com/photo-1786366562970-0fdd109196d0?auto=format&fit=crop&w=360&q=55"
-        },
-        {
-          "id": 9,
-          "name": "ستروبيري ليموند",
-          "price": "40 ألف",
-          "description": "ليموناضة بنكهة الفريز.",
-          "image": "https://images.unsplash.com/photo-1595977514600-72cbc8376c38?auto=format&fit=crop&w=360&q=55"
-        },
-        {
-          "id": 10,
-          "name": "كلاسيك موهيتو",
-          "price": "30 ألف",
-          "description": "موهيتو بدون كحول بالليمون والنعنع.",
-          "image": "https://images.unsplash.com/photo-1634496064950-02f043806b09?auto=format&fit=crop&w=360&q=55"
-        },
-        {
-          "id": 11,
-          "name": "ستروبيري موهيتو",
-          "price": "35 ألف",
-          "description": "موهيتو بدون كحول بنكهة الفريز.",
-          "image": "https://images.unsplash.com/photo-1595981267035-7b04ca84a82d?auto=format&fit=crop&w=360&q=55"
-        },
-        {
-          "id": 12,
-          "name": "رازبيري موهيتو",
-          "price": "35 ألف",
-          "description": "موهيتو بدون كحول بنكهة توت العليق.",
-          "image": "https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&fit=crop&w=360&q=55"
-        },
-        {
-          "id": 13,
-          "name": "موهيتو باشن فروت",
-          "price": "35 ألف",
-          "description": "موهيتو بدون كحول بنكهة الباشن فروت.",
-          "image": "https://images.unsplash.com/photo-1692861039913-18c0fce58f0d?auto=format&fit=crop&w=360&q=55"
-        },
-        {
-          "id": 14,
-          "name": "فايوليت كوكونت",
-          "price": "40 ألف",
-          "description": "",
+          "name": "قهوة تركية",
+          "price": "150 ل.س",
+          "description": "قهوة غنية بقوام كثيف ووجه مميز، برائحة الهيل الأصيلة.",
+          "ingredients": "بن مطحون ناعم، ماء، هيل، سكر حسب الرغبة",
           "image": ""
         },
         {
-          "id": 15,
-          "name": "عصائر طبيعية فروتي",
-          "price": "20 ألف",
-          "description": "عصير فواكه طبيعي.",
-          "image": "https://images.unsplash.com/photo-1654074517750-f854f7c27d62?auto=format&fit=crop&w=360&q=55"
+          "id": 2,
+          "name": "هوت شوكليت",
+          "price": "300 ل.س",
+          "description": "شوكولا ساخنة بقوام كريمي ومذاق كاكاو عميق ودافئ.",
+          "ingredients": "حليب، شوكولا أو كاكاو، سكر، كريمة",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "name": "كابتشينو",
+          "price": "300 ل.س",
+          "description": "إسبريسو متوازن مع حليب مبخّر ورغوة ناعمة كالمخمل.",
+          "ingredients": "إسبريسو، حليب مبخّر، رغوة حليب",
+          "image": ""
+        },
+        {
+          "id": 4,
+          "name": "نسكافيه",
+          "price": "300 ل.س",
+          "description": "قهوة سريعة بطعم ناعم ومحبّب، خفيفة على المزاج.",
+          "ingredients": "قهوة سريعة الذوبان، ماء ساخن أو حليب، سكر حسب الرغبة",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "name": "سحلب بطعم القرفة مع كعك",
+          "price": "200 ل.س",
+          "description": "سحلب كريمي دافئ بنكهة القرفة، يُقدَّم مع الكعك.",
+          "ingredients": "حليب، سحلب، سكر، قرفة، كعك",
+          "image": ""
+        },
+        {
+          "id": 6,
+          "name": "سحلب بطعم جوز الهند مع كعك",
+          "price": "200 ل.س",
+          "description": "سحلب ناعم بلمسة جوز هند حلوة، يُقدَّم مع الكعك.",
+          "ingredients": "حليب، سحلب، سكر، جوز هند، كعك",
+          "image": ""
+        },
+        {
+          "id": 7,
+          "name": "شاي كرك مع كعك",
+          "price": "200 ل.س",
+          "description": "شاي بالحليب والتوابل، غني وعطري، يُقدَّم مع الكعك.",
+          "ingredients": "شاي أسود، حليب، هيل، قرفة، زنجبيل، سكر، كعك",
+          "image": ""
+        },
+        {
+          "id": 8,
+          "name": "شاي كلاسيك",
+          "price": "150 ل.س",
+          "description": "شاي أسود صافٍ بنكهة متوازنة، رفيق كل جلسة.",
+          "ingredients": "شاي أسود، ماء، سكر حسب الرغبة",
+          "image": ""
+        },
+        {
+          "id": 9,
+          "name": "شاي أخضر",
+          "price": "150 ل.س",
+          "description": "شاي خفيف بنكهة عشبية ناعمة ونهاية نظيفة.",
+          "ingredients": "أوراق شاي أخضر، ماء",
+          "image": ""
+        },
+        {
+          "id": 10,
+          "name": "زهورات شامية",
+          "price": "150 ل.س",
+          "description": "خلطة أعشاب وزهور شامية، عطرية وهادئة.",
+          "ingredients": "بابونج، ورد جوري، زوفا، مليسة، ختمية، ماء",
+          "image": ""
+        },
+        {
+          "id": 11,
+          "name": "كمون و وليمون",
+          "price": "150 ل.س",
+          "description": "مشروب دافئ يجمع نكهة الكمون الترابية مع حموضة الليمون.",
+          "ingredients": "كمون، عصير ليمون، ماء ساخن، ملح حسب الرغبة",
+          "image": ""
         }
       ]
     },
     {
-      "title": "المشروبات الساخنة",
-      "note": "",
+      "title": "المشروبات الباردة",
+      "note": "فيرجن بدون كحول",
+      "alcohol": false,
       "items": [
         {
+          "id": 12,
+          "name": "أنتيكا أكسبرس",
+          "price": "350 ل.س",
+          "description": "مشروب أنتيكا الخاص، يُقدَّم بارداً بتوقيع المكان.",
+          "ingredients": "",
+          "image": ""
+        },
+        {
+          "id": 13,
+          "name": "أنتيكا وينتر غوست",
+          "price": "400 ل.س",
+          "description": "مشروب أنتيكا الخاص بطابع شتوي، يُقدَّم بارداً.",
+          "ingredients": "",
+          "image": ""
+        },
+        {
+          "id": 14,
+          "name": "ليمون منت ايس تي",
+          "price": "350 ل.س",
+          "description": "شاي مثلج منعش بحموضة الليمون وبرودة النعنع.",
+          "ingredients": "شاي أسود، عصير ليمون، نعنع طازج، سكر، ثلج",
+          "image": ""
+        },
+        {
+          "id": 15,
+          "name": "بيتش ايس تي",
+          "price": "350 ل.س",
+          "description": "شاي مثلج بنكهة الدراق الحلوة والناعمة.",
+          "ingredients": "شاي أسود، سيرب دراق، عصير ليمون، ثلج",
+          "image": ""
+        },
+        {
           "id": 16,
-          "name": "قهوة تركية",
-          "price": "15 ألف",
-          "description": "القهوة التركية التقليدية.",
-          "image": "https://images.unsplash.com/photo-1504630083234-14187a9df0f5?auto=format&fit=crop&w=360&q=55"
+          "name": "غرين فورست",
+          "price": "400 ل.س",
+          "description": "مشروب أخضر منعش بمذاق النعنع والتفاح الأخضر.",
+          "ingredients": "سيرب تفاح أخضر، نعنع، عصير ليمون، صودا، ثلج",
+          "image": ""
         },
         {
           "id": 17,
-          "name": "هوت شوكليت",
-          "price": "30 ألف",
-          "description": "شوكولا ساخنة.",
+          "name": "بلو أوشن",
+          "price": "400 ل.س",
+          "description": "مشروب أزرق بلون البحر، حمضي ومنعش مع لمسة برتقال.",
+          "ingredients": "سيرب بلو كوراساو بدون كحول، عصير ليمون، صودا، ثلج",
           "image": ""
         },
         {
           "id": 18,
-          "name": "كابتشينو",
-          "price": "30 ألف",
-          "description": "إسبريسو مع حليب ورغوة.",
-          "image": "https://images.unsplash.com/photo-1771736385651-c071580a9d78?auto=format&fit=crop&w=360&q=55"
+          "name": "ليتشي كلاود",
+          "price": "400 ل.س",
+          "description": "مشروب ناعم بمذاق الليتشي الزهري والحلو.",
+          "ingredients": "سيرب ليتشي، عصير ليمون، صودا، رغوة كريمية، ثلج",
+          "image": ""
         },
         {
           "id": 19,
-          "name": "نسكافيه",
-          "price": "30 ألف",
-          "description": "نسكافيه ساخنة.",
-          "image": "https://images.unsplash.com/photo-1611162458324-aae1eb4129a4?auto=format&fit=crop&w=360&q=55"
+          "name": "مانغو باشن فروت كولر",
+          "price": "400 ل.س",
+          "description": "مشروب استوائي يجمع حلاوة المانغو وحموضة الباشن فروت.",
+          "ingredients": "مانغو، باشن فروت، عصير ليمون، صودا، ثلج",
+          "image": ""
         },
         {
           "id": 20,
-          "name": "سحلب بطعم القرفة مع كعك",
-          "price": "20 ألف",
-          "description": "سحلب ساخن بالقرفة، بيتقدم مع كعك.",
+          "name": "ستربيوري ليموند",
+          "price": "400 ل.س",
+          "description": "ليموناضة بالفريز، حلوة وحامضة بلون زاهٍ.",
+          "ingredients": "فريز، عصير ليمون، سكر، ماء أو صودا، ثلج",
           "image": ""
         },
         {
           "id": 21,
-          "name": "سحلب بطعم جوز الهند مع كعك",
-          "price": "20 ألف",
-          "description": "سحلب ساخن بجوز الهند، بيتقدم مع كعك.",
+          "name": "كلاسيك موهيتو",
+          "price": "300 ل.س",
+          "description": "موهيتو بدون كحول بالنعنع والليمون، خفيف وفوّار.",
+          "ingredients": "نعنع طازج، ليمون أخضر، سكر، صودا، ثلج",
           "image": ""
         },
         {
           "id": 22,
-          "name": "شاي كرك مع كعك",
-          "price": "20 ألف",
-          "description": "شاي بالحليب والبهارات، بيتقدم مع كعك.",
+          "name": "ستربيوري موهيتو",
+          "price": "350 ل.س",
+          "description": "موهيتو بدون كحول بنكهة الفريز الحلوة والنعنع.",
+          "ingredients": "فريز، نعنع طازج، ليمون أخضر، سكر، صودا، ثلج",
           "image": ""
         },
         {
           "id": 23,
-          "name": "شاي كلاسيك",
-          "price": "15 ألف",
-          "description": "شاي أحمر.",
-          "image": "https://images.unsplash.com/photo-1778664305469-0077cd032e63?auto=format&fit=crop&w=360&q=55"
+          "name": "رازبيري موهيتو",
+          "price": "350 ل.س",
+          "description": "موهيتو بدون كحول بنكهة التوت الأحمر المائلة للحموضة.",
+          "ingredients": "توت أحمر (رازبيري)، نعنع طازج، ليمون أخضر، سكر، صودا، ثلج",
+          "image": ""
         },
         {
           "id": 24,
-          "name": "شاي أخضر",
-          "price": "15 ألف",
-          "description": "شاي أخضر ساخن.",
+          "name": "موهيتو باشن فروت",
+          "price": "350 ل.س",
+          "description": "موهيتو بدون كحول بطابع استوائي حامض وعطري.",
+          "ingredients": "باشن فروت، نعنع طازج، ليمون أخضر، سكر، صودا، ثلج",
           "image": ""
         },
         {
           "id": 25,
-          "name": "زهورات شامية",
-          "price": "15 ألف",
-          "description": "خلطة أعشاب وزهور شامية.",
+          "name": "فايوليت كوكونت",
+          "price": "400 ل.س",
+          "description": "مشروب بنفسجي كريمي بمذاق جوز الهند ولمسة زهرية.",
+          "ingredients": "سيرب بنفسج، حليب جوز هند، ثلج",
           "image": ""
         },
         {
           "id": 26,
-          "name": "كمون وليمون",
-          "price": "15 ألف",
-          "description": "مغلي الكمون مع الليمون.",
+          "name": "عصائر طبيعية فروتي",
+          "price": "200 ل.س",
+          "description": "عصير فواكه طازج بطعم الموسم.",
+          "ingredients": "فواكه طازجة حسب الموسم، ثلج",
           "image": ""
         }
       ]
@@ -197,19 +225,22 @@
     {
       "title": "النرجيلة",
       "note": "",
+      "alcohol": false,
       "items": [
         {
           "id": 27,
           "name": "نرجيلة طعمات مشكلة",
-          "price": "40 ألف",
-          "description": "",
+          "price": "400 ل.س",
+          "description": "نرجيلة بنكهات متنوعة حسب اختيارك.",
+          "ingredients": "معسّل بالنكهة المختارة، فحم",
           "image": ""
         },
         {
           "id": 28,
           "name": "نرجيلة نخلة",
-          "price": "45 ألف",
-          "description": "",
+          "price": "450 ل.س",
+          "description": "نرجيلة بمعسّل نخلة، بطعم كلاسيكي قوي.",
+          "ingredients": "معسّل نخلة، فحم",
           "image": ""
         }
       ]
@@ -217,19 +248,22 @@
     {
       "title": "الموالح",
       "note": "",
+      "alcohol": false,
       "items": [
         {
           "id": 29,
-          "name": "صحن فستق مدخن",
-          "price": "35 ألف",
-          "description": "200 غرام.",
+          "name": "صحن فستق مدخن 200 غرام",
+          "price": "350 ل.س",
+          "description": "فستق محمّص بنكهة مدخنة ومالحة، مقرمش.",
+          "ingredients": "فستق، ملح، نكهة مدخنة",
           "image": ""
         },
         {
           "id": 30,
-          "name": "صحن موالح اكسترا",
-          "price": "85 ألف",
-          "description": "200 غرام.",
+          "name": "صحن موالح اكسترا 200 غرام",
+          "price": "850 ل.س",
+          "description": "تشكيلة مكسرات فاخرة محمّصة ومملّحة.",
+          "ingredients": "كاجو، لوز، فستق، بندق، ملح",
           "image": ""
         }
       ]
@@ -237,19 +271,22 @@
     {
       "title": "سوفت درينغ",
       "note": "",
+      "alcohol": false,
       "items": [
         {
           "id": 31,
-          "name": "سفن أب",
-          "price": "15 ألف",
-          "description": "",
+          "name": "بيبسي",
+          "price": "150 ل.س",
+          "description": "مشروب غازي بنكهة الكولا، يُقدَّم بارداً.",
+          "ingredients": "ماء غازي، سكر، نكهة كولا، كافيين",
           "image": ""
         },
         {
           "id": 32,
-          "name": "بيبسي",
-          "price": "15 ألف",
-          "description": "",
+          "name": "سفن أب",
+          "price": "150 ل.س",
+          "description": "مشروب غازي شفاف بنكهة الليمون الأصفر والأخضر.",
+          "ingredients": "ماء غازي، سكر، نكهة ليمون",
           "image": ""
         }
       ]
@@ -257,19 +294,487 @@
     {
       "title": "إنيرجي درينغ",
       "note": "",
+      "alcohol": false,
       "items": [
         {
           "id": 33,
           "name": "بايسون",
-          "price": "20 ألف",
-          "description": "",
+          "price": "150 ل.س",
+          "description": "مشروب طاقة غازي بمذاق حلو وحمضي.",
+          "ingredients": "ماء غازي، سكر، كافيين، تورين، فيتامينات B",
           "image": ""
         },
         {
           "id": 34,
           "name": "ريد بول",
-          "price": "30 ألف",
-          "description": "",
+          "price": "150 ل.س",
+          "description": "مشروب طاقة غازي بمذاقه الحلو الحامض المعروف.",
+          "ingredients": "ماء غازي، سكر، كافيين، تورين، فيتامينات B",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "title": "Vodka",
+      "note": "مشروبات كحولية",
+      "alcohol": true,
+      "items": [
+        {
+          "id": 35,
+          "name": "Cosmopolitan",
+          "price": "",
+          "description": "كوكتيل وردي أنيق بمذاق التوت البري والحمضيات.",
+          "ingredients": "فودكا، تريبل سيك، عصير توت بري (كرانبيري)، عصير ليمون أخضر",
+          "image": ""
+        },
+        {
+          "id": 36,
+          "name": "Apple martini",
+          "price": "",
+          "description": "مارتيني بنكهة التفاح الأخضر، حلو مع حموضة لطيفة.",
+          "ingredients": "فودكا، ليكيور تفاح أخضر، عصير ليمون",
+          "image": ""
+        },
+        {
+          "id": 37,
+          "name": "Say Less",
+          "price": "",
+          "description": "كوكتيل من توقيع البار بقاعدة الفودكا.",
+          "ingredients": "فودكا",
+          "image": ""
+        },
+        {
+          "id": 38,
+          "name": "Bronx",
+          "price": "",
+          "description": "كوكتيل كلاسيكي بمذاق البرتقال مع نكهة الفيرموث العشبية.",
+          "ingredients": "فودكا، فيرموث حلو، فيرموث جاف، عصير برتقال",
+          "image": ""
+        },
+        {
+          "id": 39,
+          "name": "Pink panther",
+          "price": "",
+          "description": "كوكتيل وردي كريمي بمذاق اللوز الحلو.",
+          "ingredients": "فودكا، أماريتو، كريمة، غرينادين",
+          "image": ""
+        },
+        {
+          "id": 40,
+          "name": "Electric",
+          "price": "",
+          "description": "كوكتيل أزرق لامع بمذاق الليموناضة والبرتقال.",
+          "ingredients": "فودكا، بلو كوراساو، ليموناضة، صودا بالليمون",
+          "image": ""
+        },
+        {
+          "id": 41,
+          "name": "White Russian",
+          "price": "",
+          "description": "كوكتيل كريمي بمذاق القهوة، أقرب إلى الحلوى.",
+          "ingredients": "فودكا، ليكيور قهوة، كريمة",
+          "image": ""
+        },
+        {
+          "id": 42,
+          "name": "Melon Ball",
+          "price": "",
+          "description": "كوكتيل فاكهي بمذاق الشمام الحلو والبرتقال.",
+          "ingredients": "فودكا، ليكيور شمام (ميدوري)، عصير برتقال",
+          "image": ""
+        },
+        {
+          "id": 43,
+          "name": "Pornstar Martini",
+          "price": "",
+          "description": "كوكتيل استوائي بمذاق الباشن فروت والفانيلا.",
+          "ingredients": "فودكا فانيلا، ليكيور باشن فروت، باشن فروت، عصير ليمون أخضر، سيرب فانيلا، نبيذ فوّار جانباً",
+          "image": ""
+        },
+        {
+          "id": 44,
+          "name": "Black Russian",
+          "price": "",
+          "description": "كوكتيل قوي بمذاق القهوة الداكنة والحلاوة الخفيفة.",
+          "ingredients": "فودكا، ليكيور قهوة",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "title": "Gin",
+      "note": "مشروبات كحولية",
+      "alcohol": true,
+      "items": [
+        {
+          "id": 45,
+          "name": "Negroni",
+          "price": "",
+          "description": "كوكتيل إيطالي مرّ وعطري بلمسة برتقال.",
+          "ingredients": "جن، كامباري، فيرموث حلو، قشر برتقال",
+          "image": ""
+        },
+        {
+          "id": 46,
+          "name": "Gimlet",
+          "price": "",
+          "description": "كوكتيل حاد ومنعش بحموضة الليمون الأخضر.",
+          "ingredients": "جن، عصير ليمون أخضر، سيرب سكر",
+          "image": ""
+        },
+        {
+          "id": 47,
+          "name": "Blue Lady",
+          "price": "",
+          "description": "كوكتيل أزرق حريري القوام بمذاق البرتقال والليمون.",
+          "ingredients": "جن، بلو كوراساو، عصير ليمون، بياض بيض",
+          "image": ""
+        },
+        {
+          "id": 48,
+          "name": "Jasmine",
+          "price": "",
+          "description": "كوكتيل حمضي بمرارة خفيفة ومذاق قريب من الغريب فروت.",
+          "ingredients": "جن، تريبل سيك، كامباري، عصير ليمون",
+          "image": ""
+        },
+        {
+          "id": 49,
+          "name": "Franken Jack",
+          "price": "",
+          "description": "كوكتيل كلاسيكي جاف وقوي بلمسة مشمش وبرتقال.",
+          "ingredients": "جن، فيرموث جاف، براندي مشمش، تريبل سيك",
+          "image": ""
+        },
+        {
+          "id": 50,
+          "name": "Corpse Reviver",
+          "price": "",
+          "description": "كوكتيل كلاسيكي حمضي ومنعش بنفحة يانسون.",
+          "ingredients": "جن، تريبل سيك، ليليه بلان، عصير ليمون، أبسنت",
+          "image": ""
+        },
+        {
+          "id": 51,
+          "name": "Kiss in the Dark",
+          "price": "",
+          "description": "كوكتيل قوي بمذاق الكرز ونهاية جافة.",
+          "ingredients": "جن، براندي كرز، فيرموث جاف",
+          "image": ""
+        },
+        {
+          "id": 52,
+          "name": "Fallen Angel",
+          "price": "",
+          "description": "كوكتيل حامض ومنعش بلمسة نعنع وأعشاب.",
+          "ingredients": "جن، عصير ليمون أخضر، كريم دو مينت (ليكيور نعنع)، أنغوستورا بيترز",
+          "image": ""
+        },
+        {
+          "id": 53,
+          "name": "Eden",
+          "price": "",
+          "description": "كوكتيل زهري عطري بلمسة ماء الورد والليمون.",
+          "ingredients": "جن، ليكيور بارفيه أمور، عصير ليمون، ماء ورد",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "title": "Rum",
+      "note": "مشروبات كحولية",
+      "alcohol": true,
+      "items": [
+        {
+          "id": 54,
+          "name": "Lychee Kiss",
+          "price": "",
+          "description": "كوكتيل زهري حلو بمذاق الليتشي.",
+          "ingredients": "روم أبيض، ليكيور ليتشي، عصير ليمون أخضر",
+          "image": ""
+        },
+        {
+          "id": 55,
+          "name": "Liquid Marijuana",
+          "price": "",
+          "description": "كوكتيل أخضر استوائي بمذاق الأناناس وجوز الهند والشمام. الاسم من لونه فقط ولا يحتوي على حشيش.",
+          "ingredients": "روم متبّل، روم جوز هند، ليكيور شمام، بلو كوراساو، عصير أناناس، سويت آند ساور",
+          "image": ""
+        },
+        {
+          "id": 56,
+          "name": "Daiquiri",
+          "price": "",
+          "description": "كوكتيل كوبي بسيط يوازن بين الحموضة والحلاوة.",
+          "ingredients": "روم أبيض، عصير ليمون أخضر، سيرب سكر",
+          "image": ""
+        },
+        {
+          "id": 57,
+          "name": "Green Eyes",
+          "price": "",
+          "description": "كوكتيل أخضر كريمي بمذاق الشمام والأناناس.",
+          "ingredients": "روم، ليكيور شمام (ميدوري)، عصير أناناس، كريمة جوز هند، عصير ليمون أخضر",
+          "image": ""
+        },
+        {
+          "id": 58,
+          "name": "Painkiller",
+          "price": "",
+          "description": "كوكتيل استوائي كريمي بمذاق الأناناس وجوز الهند.",
+          "ingredients": "روم داكن، عصير أناناس، عصير برتقال، كريمة جوز هند، جوزة الطيب",
+          "image": ""
+        },
+        {
+          "id": 59,
+          "name": "Bikini Martini",
+          "price": "",
+          "description": "كوكتيل صيفي حلو بمذاق جوز الهند والأناناس.",
+          "ingredients": "روم جوز هند، فودكا، عصير أناناس، غرينادين",
+          "image": ""
+        },
+        {
+          "id": 60,
+          "name": "Judge",
+          "price": "",
+          "description": "كوكتيل حامض حلو بلون وردي ولمسة رمان.",
+          "ingredients": "روم أبيض، جن، عصير ليمون، غرينادين",
+          "image": ""
+        },
+        {
+          "id": 61,
+          "name": "Physic Frog",
+          "price": "",
+          "description": "كوكتيل من توقيع البار بقاعدة الروم.",
+          "ingredients": "روم",
+          "image": ""
+        },
+        {
+          "id": 62,
+          "name": "Beast",
+          "price": "",
+          "description": "كوكتيل من توقيع البار بقاعدة الروم.",
+          "ingredients": "روم",
+          "image": ""
+        },
+        {
+          "id": 63,
+          "name": "Mai Tai",
+          "price": "",
+          "description": "كوكتيل استوائي شهير بمذاق اللوز والحمضيات.",
+          "ingredients": "روم، كوراساو برتقال، سيرب لوز (أورجا)، عصير ليمون أخضر",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "title": "Tequila",
+      "note": "مشروبات كحولية",
+      "alcohol": true,
+      "items": [
+        {
+          "id": 64,
+          "name": "Blue Margarita",
+          "price": "",
+          "description": "مارغريتا زرقاء بمذاق البرتقال والليمون مع حافة مملّحة.",
+          "ingredients": "تيكيلا، بلو كوراساو، عصير ليمون أخضر، ملح",
+          "image": ""
+        },
+        {
+          "id": 65,
+          "name": "Tequila Sunshine",
+          "price": "",
+          "description": "كوكتيل متدرّج الألوان بمذاق البرتقال والرمان الحلو.",
+          "ingredients": "تيكيلا، عصير برتقال، غرينادين",
+          "image": ""
+        },
+        {
+          "id": 66,
+          "name": "Diablo",
+          "price": "",
+          "description": "كوكتيل فوّار بمذاق الكشمش الأسود والزنجبيل.",
+          "ingredients": "تيكيلا، كريم دو كاسيس، عصير ليمون أخضر، جنجر بير",
+          "image": ""
+        },
+        {
+          "id": 67,
+          "name": "Brave Bull",
+          "price": "",
+          "description": "كوكتيل قوي يجمع التيكيلا مع مذاق القهوة.",
+          "ingredients": "تيكيلا، ليكيور قهوة",
+          "image": ""
+        },
+        {
+          "id": 68,
+          "name": "Lilly Bad",
+          "price": "",
+          "description": "كوكتيل من توقيع البار بقاعدة التيكيلا.",
+          "ingredients": "تيكيلا",
+          "image": ""
+        },
+        {
+          "id": 69,
+          "name": "Shady Lady",
+          "price": "",
+          "description": "كوكتيل فاكهي بمذاق الشمام والغريب فروت.",
+          "ingredients": "تيكيلا، ليكيور شمام، عصير غريب فروت",
+          "image": ""
+        },
+        {
+          "id": 70,
+          "name": "Hot Pants",
+          "price": "",
+          "description": "كوكتيل جريء بمذاق النعنع والغريب فروت مع حافة مملّحة.",
+          "ingredients": "تيكيلا، شنابس نعنع، عصير غريب فروت، سكر ناعم، ملح",
+          "image": ""
+        },
+        {
+          "id": 71,
+          "name": "High Plains Drifter",
+          "price": "",
+          "description": "كوكتيل حامض بالعسل مع لمسة مرارة خفيفة.",
+          "ingredients": "تيكيلا، عصير ليمون أخضر، سيرب عسل، أنغوستورا بيترز، كامباري",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "title": "Whiskey",
+      "note": "مشروبات كحولية",
+      "alcohol": true,
+      "items": [
+        {
+          "id": 72,
+          "name": "Whiskey Sour",
+          "price": "",
+          "description": "كوكتيل كلاسيكي حامض حلو بقوام ناعم.",
+          "ingredients": "ويسكي بوربون، عصير ليمون، سيرب سكر، بياض بيض (اختياري)",
+          "image": ""
+        },
+        {
+          "id": 73,
+          "name": "Old Fashioned",
+          "price": "",
+          "description": "كوكتيل كلاسيكي قوي بلمسة سكر وقشر برتقال.",
+          "ingredients": "ويسكي بوربون، سكر، أنغوستورا بيترز، قشر برتقال",
+          "image": ""
+        },
+        {
+          "id": 74,
+          "name": "Blood and Sand",
+          "price": "",
+          "description": "كوكتيل بمذاق الكرز والبرتقال مع نفحة مدخنة.",
+          "ingredients": "ويسكي سكوتش، ليكيور كرز، فيرموث حلو، عصير برتقال",
+          "image": ""
+        },
+        {
+          "id": 75,
+          "name": "19th Century",
+          "price": "",
+          "description": "كوكتيل غني يجمع الكاكاو والليمون مع البوربون.",
+          "ingredients": "ويسكي بوربون، ليليه روج، كريم دو كاكاو، عصير ليمون",
+          "image": ""
+        },
+        {
+          "id": 76,
+          "name": "Black Hawk",
+          "price": "",
+          "description": "كوكتيل بمذاق البرقوق البري، حلو ودافئ.",
+          "ingredients": "ويسكي، سلو جن، عصير ليمون، كرز",
+          "image": ""
+        },
+        {
+          "id": 77,
+          "name": "The Bone",
+          "price": "",
+          "description": "شوت حار ولاذع بلمسة تاباسكو.",
+          "ingredients": "ويسكي راي، عصير ليمون أخضر، سيرب سكر، تاباسكو",
+          "image": ""
+        },
+        {
+          "id": 78,
+          "name": "Vanilla Bean",
+          "price": "",
+          "description": "كوكتيل ناعم ودافئ بنكهة الفانيلا الطبيعية.",
+          "ingredients": "ويسكي بوربون، فانيلا، عصير ليمون، سيرب سكر",
+          "image": ""
+        },
+        {
+          "id": 79,
+          "name": "Godfather",
+          "price": "",
+          "description": "كوكتيل بسيط وقوي بمذاق اللوز الحلو.",
+          "ingredients": "ويسكي سكوتش، أماريتو",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "title": "Jagermeister",
+      "note": "مشروبات كحولية",
+      "alcohol": true,
+      "items": [
+        {
+          "id": 80,
+          "name": "Jager Bomb",
+          "price": "",
+          "description": "شوت ياغرمايستر العشبي مع مشروب الطاقة.",
+          "ingredients": "ياغرمايستر، مشروب طاقة",
+          "image": ""
+        },
+        {
+          "id": 81,
+          "name": "Deer Hunter",
+          "price": "",
+          "description": "كوكتيل فوّار بمذاق الأعشاب والروت بير مع الليمون.",
+          "ingredients": "ياغرمايستر، فودكا، روت بير، عصير ليمون",
+          "image": ""
+        },
+        {
+          "id": 82,
+          "name": "Citrus and Bright (Jagerita)",
+          "price": "",
+          "description": "مارغريتا بالياغرمايستر، عشبية وحمضية.",
+          "ingredients": "ياغرمايستر، تريبل سيك، عصير ليمون أخضر، سيرب سكر",
+          "image": ""
+        },
+        {
+          "id": 83,
+          "name": "Liquid Cocaine",
+          "price": "",
+          "description": "شوت قوي جداً بمذاق القرفة والنعنع والأعشاب. الاسم مجازي ولا يحتوي على أي مخدر.",
+          "ingredients": "ياغرمايستر، شنابس قرفة، شنابس نعنع",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "title": "Wine",
+      "note": "مشروبات كحولية",
+      "alcohol": true,
+      "items": [
+        {
+          "id": 84,
+          "name": "Red Dry Wine",
+          "price": "",
+          "description": "نبيذ أحمر جاف بقوام ممتلئ ونكهة فواكه داكنة.",
+          "ingredients": "عنب أحمر مخمّر",
+          "image": ""
+        },
+        {
+          "id": 85,
+          "name": "Sweet Red Wine",
+          "price": "",
+          "description": "نبيذ أحمر حلو بنكهة التوت والكرز الناضج.",
+          "ingredients": "عنب أحمر مخمّر، بسكر متبقٍّ أعلى",
+          "image": ""
+        },
+        {
+          "id": 86,
+          "name": "White Wine",
+          "price": "",
+          "description": "نبيذ أبيض خفيف ومنعش بنكهة الحمضيات والفواكه البيضاء.",
+          "ingredients": "عنب أبيض مخمّر",
           "image": ""
         }
       ]
