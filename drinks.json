@@ -277,7 +277,7 @@
           "id": 31,
           "name": "بيبسي",
           "price": "150 ل.س",
-          "description": "مشروب غازي بنكهة الكولا، يُقدَّم بارداً.",
+          "description": "",
           "ingredients": "ماء غازي، سكر، نكهة كولا، كافيين",
           "image": ""
         },
@@ -285,7 +285,7 @@
           "id": 32,
           "name": "سفن أب",
           "price": "150 ل.س",
-          "description": "مشروب غازي شفاف بنكهة الليمون الأصفر والأخضر.",
+          "description": "",
           "ingredients": "ماء غازي، سكر، نكهة ليمون",
           "image": ""
         }
@@ -300,7 +300,7 @@
           "id": 33,
           "name": "بايسون",
           "price": "150 ل.س",
-          "description": "مشروب طاقة غازي بمذاق حلو وحمضي.",
+          "description": "",
           "ingredients": "ماء غازي، سكر، كافيين، تورين، فيتامينات B",
           "image": ""
         },
@@ -308,7 +308,7 @@
           "id": 34,
           "name": "ريد بول",
           "price": "150 ل.س",
-          "description": "مشروب طاقة غازي بمذاقه الحلو الحامض المعروف.",
+          "description": "",
           "ingredients": "ماء غازي، سكر، كافيين، تورين، فيتامينات B",
           "image": ""
         }
@@ -323,7 +323,7 @@
           "id": 35,
           "name": "Cosmopolitan",
           "price": "",
-          "description": "كوكتيل وردي أنيق بمذاق التوت البري والحمضيات.",
+          "description": "",
           "ingredients": "فودكا، تريبل سيك، عصير توت بري (كرانبيري)، عصير ليمون أخضر",
           "image": ""
         },
@@ -331,7 +331,7 @@
           "id": 36,
           "name": "Apple martini",
           "price": "",
-          "description": "مارتيني بنكهة التفاح الأخضر، حلو مع حموضة لطيفة.",
+          "description": "",
           "ingredients": "فودكا، ليكيور تفاح أخضر، عصير ليمون",
           "image": ""
         },
@@ -339,7 +339,7 @@
           "id": 37,
           "name": "Say Less",
           "price": "",
-          "description": "كوكتيل من توقيع البار بقاعدة الفودكا.",
+          "description": "",
           "ingredients": "فودكا",
           "image": ""
         },
@@ -347,7 +347,7 @@
           "id": 38,
           "name": "Bronx",
           "price": "",
-          "description": "كوكتيل كلاسيكي بمذاق البرتقال مع نكهة الفيرموث العشبية.",
+          "description": "",
           "ingredients": "فودكا، فيرموث حلو، فيرموث جاف، عصير برتقال",
           "image": ""
         },
@@ -355,7 +355,7 @@
           "id": 39,
           "name": "Pink panther",
           "price": "",
-          "description": "كوكتيل وردي كريمي بمذاق اللوز الحلو.",
+          "description": "",
           "ingredients": "فودكا، أماريتو، كريمة، غرينادين",
           "image": ""
         },
@@ -363,7 +363,7 @@
           "id": 40,
           "name": "Electric",
           "price": "",
-          "description": "كوكتيل أزرق لامع بمذاق الليموناضة والبرتقال.",
+          "description": "",
           "ingredients": "فودكا، بلو كوراساو، ليموناضة، صودا بالليمون",
           "image": ""
         },
@@ -371,7 +371,7 @@
           "id": 41,
           "name": "White Russian",
           "price": "",
-          "description": "كوكتيل كريمي بمذاق القهوة، أقرب إلى الحلوى.",
+          "description": "",
           "ingredients": "فودكا، ليكيور قهوة، كريمة",
           "image": ""
         },
@@ -379,7 +379,7 @@
           "id": 42,
           "name": "Melon Ball",
           "price": "",
-          "description": "كوكتيل فاكهي بمذاق الشمام الحلو والبرتقال.",
+          "description": "",
           "ingredients": "فودكا، ليكيور شمام (ميدوري)، عصير برتقال",
           "image": ""
         },
@@ -387,7 +387,7 @@
           "id": 43,
           "name": "Pornstar Martini",
           "price": "",
-          "description": "كوكتيل استوائي بمذاق الباشن فروت والفانيلا.",
+          "description": "",
           "ingredients": "فودكا فانيلا، ليكيور باشن فروت، باشن فروت، عصير ليمون أخضر، سيرب فانيلا، نبيذ فوّار جانباً",
           "image": ""
         },
@@ -395,7 +395,7 @@
           "id": 44,
           "name": "Black Russian",
           "price": "",
-          "description": "كوكتيل قوي بمذاق القهوة الداكنة والحلاوة الخفيفة.",
+          "description": "",
           "ingredients": "فودكا، ليكيور قهوة",
           "image": ""
         }
@@ -410,7 +410,7 @@
           "id": 45,
           "name": "Negroni",
           "price": "",
-          "description": "كوكتيل إيطالي مرّ وعطري بلمسة برتقال.",
+          "description": "",
           "ingredients": "جن، كامباري، فيرموث حلو، قشر برتقال",
           "image": ""
         },
@@ -418,7 +418,7 @@
           "id": 46,
           "name": "Gimlet",
           "price": "",
-          "description": "كوكتيل حاد ومنعش بحموضة الليمون الأخضر.",
+          "description": "",
           "ingredients": "جن، عصير ليمون أخضر، سيرب سكر",
           "image": ""
         },
@@ -426,7 +426,7 @@
           "id": 47,
           "name": "Blue Lady",
           "price": "",
-          "description": "كوكتيل أزرق حريري القوام بمذاق البرتقال والليمون.",
+          "description": "",
           "ingredients": "جن، بلو كوراساو، عصير ليمون، بياض بيض",
           "image": ""
         },
@@ -434,7 +434,7 @@
           "id": 48,
           "name": "Jasmine",
           "price": "",
-          "description": "كوكتيل حمضي بمرارة خفيفة ومذاق قريب من الغريب فروت.",
+          "description": "",
           "ingredients": "جن، تريبل سيك، كامباري، عصير ليمون",
           "image": ""
         },
@@ -442,7 +442,7 @@
           "id": 49,
           "name": "Franken Jack",
           "price": "",
-          "description": "كوكتيل كلاسيكي جاف وقوي بلمسة مشمش وبرتقال.",
+          "description": "",
           "ingredients": "جن، فيرموث جاف، براندي مشمش، تريبل سيك",
           "image": ""
         },
@@ -450,7 +450,7 @@
           "id": 50,
           "name": "Corpse Reviver",
           "price": "",
-          "description": "كوكتيل كلاسيكي حمضي ومنعش بنفحة يانسون.",
+          "description": "",
           "ingredients": "جن، تريبل سيك، ليليه بلان، عصير ليمون، أبسنت",
           "image": ""
         },
@@ -458,7 +458,7 @@
           "id": 51,
           "name": "Kiss in the Dark",
           "price": "",
-          "description": "كوكتيل قوي بمذاق الكرز ونهاية جافة.",
+          "description": "",
           "ingredients": "جن، براندي كرز، فيرموث جاف",
           "image": ""
         },
@@ -466,7 +466,7 @@
           "id": 52,
           "name": "Fallen Angel",
           "price": "",
-          "description": "كوكتيل حامض ومنعش بلمسة نعنع وأعشاب.",
+          "description": "",
           "ingredients": "جن، عصير ليمون أخضر، كريم دو مينت (ليكيور نعنع)، أنغوستورا بيترز",
           "image": ""
         },
@@ -474,7 +474,7 @@
           "id": 53,
           "name": "Eden",
           "price": "",
-          "description": "كوكتيل زهري عطري بلمسة ماء الورد والليمون.",
+          "description": "",
           "ingredients": "جن، ليكيور بارفيه أمور، عصير ليمون، ماء ورد",
           "image": ""
         }
@@ -489,7 +489,7 @@
           "id": 54,
           "name": "Lychee Kiss",
           "price": "",
-          "description": "كوكتيل زهري حلو بمذاق الليتشي.",
+          "description": "",
           "ingredients": "روم أبيض، ليكيور ليتشي، عصير ليمون أخضر",
           "image": ""
         },
@@ -497,7 +497,7 @@
           "id": 55,
           "name": "Liquid Marijuana",
           "price": "",
-          "description": "كوكتيل أخضر استوائي بمذاق الأناناس وجوز الهند والشمام. الاسم من لونه فقط ولا يحتوي على حشيش.",
+          "description": "",
           "ingredients": "روم متبّل، روم جوز هند، ليكيور شمام، بلو كوراساو، عصير أناناس، سويت آند ساور",
           "image": ""
         },
@@ -505,7 +505,7 @@
           "id": 56,
           "name": "Daiquiri",
           "price": "",
-          "description": "كوكتيل كوبي بسيط يوازن بين الحموضة والحلاوة.",
+          "description": "",
           "ingredients": "روم أبيض، عصير ليمون أخضر، سيرب سكر",
           "image": ""
         },
@@ -513,7 +513,7 @@
           "id": 57,
           "name": "Green Eyes",
           "price": "",
-          "description": "كوكتيل أخضر كريمي بمذاق الشمام والأناناس.",
+          "description": "",
           "ingredients": "روم، ليكيور شمام (ميدوري)، عصير أناناس، كريمة جوز هند، عصير ليمون أخضر",
           "image": ""
         },
@@ -521,7 +521,7 @@
           "id": 58,
           "name": "Painkiller",
           "price": "",
-          "description": "كوكتيل استوائي كريمي بمذاق الأناناس وجوز الهند.",
+          "description": "",
           "ingredients": "روم داكن، عصير أناناس، عصير برتقال، كريمة جوز هند، جوزة الطيب",
           "image": ""
         },
@@ -529,7 +529,7 @@
           "id": 59,
           "name": "Bikini Martini",
           "price": "",
-          "description": "كوكتيل صيفي حلو بمذاق جوز الهند والأناناس.",
+          "description": "",
           "ingredients": "روم جوز هند، فودكا، عصير أناناس، غرينادين",
           "image": ""
         },
@@ -537,7 +537,7 @@
           "id": 60,
           "name": "Judge",
           "price": "",
-          "description": "كوكتيل حامض حلو بلون وردي ولمسة رمان.",
+          "description": "",
           "ingredients": "روم أبيض، جن، عصير ليمون، غرينادين",
           "image": ""
         },
@@ -545,7 +545,7 @@
           "id": 61,
           "name": "Physic Frog",
           "price": "",
-          "description": "كوكتيل من توقيع البار بقاعدة الروم.",
+          "description": "",
           "ingredients": "روم",
           "image": ""
         },
@@ -553,7 +553,7 @@
           "id": 62,
           "name": "Beast",
           "price": "",
-          "description": "كوكتيل من توقيع البار بقاعدة الروم.",
+          "description": "",
           "ingredients": "روم",
           "image": ""
         },
@@ -561,7 +561,7 @@
           "id": 63,
           "name": "Mai Tai",
           "price": "",
-          "description": "كوكتيل استوائي شهير بمذاق اللوز والحمضيات.",
+          "description": "",
           "ingredients": "روم، كوراساو برتقال، سيرب لوز (أورجا)، عصير ليمون أخضر",
           "image": ""
         }
@@ -576,7 +576,7 @@
           "id": 64,
           "name": "Blue Margarita",
           "price": "",
-          "description": "مارغريتا زرقاء بمذاق البرتقال والليمون مع حافة مملّحة.",
+          "description": "",
           "ingredients": "تيكيلا، بلو كوراساو، عصير ليمون أخضر، ملح",
           "image": ""
         },
@@ -584,7 +584,7 @@
           "id": 65,
           "name": "Tequila Sunshine",
           "price": "",
-          "description": "كوكتيل متدرّج الألوان بمذاق البرتقال والرمان الحلو.",
+          "description": "",
           "ingredients": "تيكيلا، عصير برتقال، غرينادين",
           "image": ""
         },
@@ -592,7 +592,7 @@
           "id": 66,
           "name": "Diablo",
           "price": "",
-          "description": "كوكتيل فوّار بمذاق الكشمش الأسود والزنجبيل.",
+          "description": "",
           "ingredients": "تيكيلا، كريم دو كاسيس، عصير ليمون أخضر، جنجر بير",
           "image": ""
         },
@@ -600,7 +600,7 @@
           "id": 67,
           "name": "Brave Bull",
           "price": "",
-          "description": "كوكتيل قوي يجمع التيكيلا مع مذاق القهوة.",
+          "description": "",
           "ingredients": "تيكيلا، ليكيور قهوة",
           "image": ""
         },
@@ -608,7 +608,7 @@
           "id": 68,
           "name": "Lilly Bad",
           "price": "",
-          "description": "كوكتيل من توقيع البار بقاعدة التيكيلا.",
+          "description": "",
           "ingredients": "تيكيلا",
           "image": ""
         },
@@ -616,7 +616,7 @@
           "id": 69,
           "name": "Shady Lady",
           "price": "",
-          "description": "كوكتيل فاكهي بمذاق الشمام والغريب فروت.",
+          "description": "",
           "ingredients": "تيكيلا، ليكيور شمام، عصير غريب فروت",
           "image": ""
         },
@@ -624,7 +624,7 @@
           "id": 70,
           "name": "Hot Pants",
           "price": "",
-          "description": "كوكتيل جريء بمذاق النعنع والغريب فروت مع حافة مملّحة.",
+          "description": "",
           "ingredients": "تيكيلا، شنابس نعنع، عصير غريب فروت، سكر ناعم، ملح",
           "image": ""
         },
@@ -632,7 +632,7 @@
           "id": 71,
           "name": "High Plains Drifter",
           "price": "",
-          "description": "كوكتيل حامض بالعسل مع لمسة مرارة خفيفة.",
+          "description": "",
           "ingredients": "تيكيلا، عصير ليمون أخضر، سيرب عسل، أنغوستورا بيترز، كامباري",
           "image": ""
         }
@@ -647,7 +647,7 @@
           "id": 72,
           "name": "Whiskey Sour",
           "price": "",
-          "description": "كوكتيل كلاسيكي حامض حلو بقوام ناعم.",
+          "description": "",
           "ingredients": "ويسكي بوربون، عصير ليمون، سيرب سكر، بياض بيض (اختياري)",
           "image": ""
         },
@@ -655,7 +655,7 @@
           "id": 73,
           "name": "Old Fashioned",
           "price": "",
-          "description": "كوكتيل كلاسيكي قوي بلمسة سكر وقشر برتقال.",
+          "description": "",
           "ingredients": "ويسكي بوربون، سكر، أنغوستورا بيترز، قشر برتقال",
           "image": ""
         },
@@ -663,7 +663,7 @@
           "id": 74,
           "name": "Blood and Sand",
           "price": "",
-          "description": "كوكتيل بمذاق الكرز والبرتقال مع نفحة مدخنة.",
+          "description": "",
           "ingredients": "ويسكي سكوتش، ليكيور كرز، فيرموث حلو، عصير برتقال",
           "image": ""
         },
@@ -671,7 +671,7 @@
           "id": 75,
           "name": "19th Century",
           "price": "",
-          "description": "كوكتيل غني يجمع الكاكاو والليمون مع البوربون.",
+          "description": "",
           "ingredients": "ويسكي بوربون، ليليه روج، كريم دو كاكاو، عصير ليمون",
           "image": ""
         },
@@ -679,7 +679,7 @@
           "id": 76,
           "name": "Black Hawk",
           "price": "",
-          "description": "كوكتيل بمذاق البرقوق البري، حلو ودافئ.",
+          "description": "",
           "ingredients": "ويسكي، سلو جن، عصير ليمون، كرز",
           "image": ""
         },
@@ -687,7 +687,7 @@
           "id": 77,
           "name": "The Bone",
           "price": "",
-          "description": "شوت حار ولاذع بلمسة تاباسكو.",
+          "description": "",
           "ingredients": "ويسكي راي، عصير ليمون أخضر، سيرب سكر، تاباسكو",
           "image": ""
         },
@@ -695,7 +695,7 @@
           "id": 78,
           "name": "Vanilla Bean",
           "price": "",
-          "description": "كوكتيل ناعم ودافئ بنكهة الفانيلا الطبيعية.",
+          "description": "",
           "ingredients": "ويسكي بوربون، فانيلا، عصير ليمون، سيرب سكر",
           "image": ""
         },
@@ -703,7 +703,7 @@
           "id": 79,
           "name": "Godfather",
           "price": "",
-          "description": "كوكتيل بسيط وقوي بمذاق اللوز الحلو.",
+          "description": "",
           "ingredients": "ويسكي سكوتش، أماريتو",
           "image": ""
         }
@@ -718,7 +718,7 @@
           "id": 80,
           "name": "Jager Bomb",
           "price": "",
-          "description": "شوت ياغرمايستر العشبي مع مشروب الطاقة.",
+          "description": "",
           "ingredients": "ياغرمايستر، مشروب طاقة",
           "image": ""
         },
@@ -726,7 +726,7 @@
           "id": 81,
           "name": "Deer Hunter",
           "price": "",
-          "description": "كوكتيل فوّار بمذاق الأعشاب والروت بير مع الليمون.",
+          "description": "",
           "ingredients": "ياغرمايستر، فودكا، روت بير، عصير ليمون",
           "image": ""
         },
@@ -734,7 +734,7 @@
           "id": 82,
           "name": "Citrus and Bright (Jagerita)",
           "price": "",
-          "description": "مارغريتا بالياغرمايستر، عشبية وحمضية.",
+          "description": "",
           "ingredients": "ياغرمايستر، تريبل سيك، عصير ليمون أخضر، سيرب سكر",
           "image": ""
         },
@@ -742,7 +742,7 @@
           "id": 83,
           "name": "Liquid Cocaine",
           "price": "",
-          "description": "شوت قوي جداً بمذاق القرفة والنعنع والأعشاب. الاسم مجازي ولا يحتوي على أي مخدر.",
+          "description": "",
           "ingredients": "ياغرمايستر، شنابس قرفة، شنابس نعنع",
           "image": ""
         }
@@ -757,7 +757,7 @@
           "id": 84,
           "name": "Red Dry Wine",
           "price": "",
-          "description": "نبيذ أحمر جاف بقوام ممتلئ ونكهة فواكه داكنة.",
+          "description": "",
           "ingredients": "عنب أحمر مخمّر",
           "image": ""
         },
@@ -765,7 +765,7 @@
           "id": 85,
           "name": "Sweet Red Wine",
           "price": "",
-          "description": "نبيذ أحمر حلو بنكهة التوت والكرز الناضج.",
+          "description": "",
           "ingredients": "عنب أحمر مخمّر، بسكر متبقٍّ أعلى",
           "image": ""
         },
@@ -773,7 +773,7 @@
           "id": 86,
           "name": "White Wine",
           "price": "",
-          "description": "نبيذ أبيض خفيف ومنعش بنكهة الحمضيات والفواكه البيضاء.",
+          "description": "",
           "ingredients": "عنب أبيض مخمّر",
           "image": ""
         }
