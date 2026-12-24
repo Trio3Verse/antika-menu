@@ -108,7 +108,7 @@ function show(i){
   picture($("dpic"), d, 700, true);
   $("dpic").classList.toggle("none", !d.image);
   $("dname").textContent = d.name;
-  $("ddesc").textContent = d.description || "اسأل الكرسون عن حكاية هالصنف.";
+  $("ddesc").textContent = d.description || "اسأل الويتر عن حكاية هالصنف.";
   $("ding").textContent = d.ingredients ? "المكونات: " + d.ingredients : "";
   $("dprice").textContent = d.price || "";
   if(!$("box").open) $("box").showModal();
